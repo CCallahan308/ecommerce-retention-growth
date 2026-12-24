@@ -218,3 +218,9 @@ Three retention projects, three different questions:
 - [SignalForge](https://github.com/CCallahan308/signalforge) — *which model, and is the difference real?* (bootstrap CIs, paired tests, calibration)
 - [Churn ROI Simulator](https://github.com/CCallahan308/churn-roi-simulator) — *what is a churn score worth in dollars when the base rate caps lift?* (retention-budget ROI simulator)
 - **This repo** — *which customers to win back, at what LTV?* (KKBox segmentation)
+
+<!-- CODEGRAPH_START -->
+## CodeGraph for AI coding agents
+
+This repo is set up for [CodeGraph](https://github.com/colbymchenry/codegraph), a local code graph that Claude Code queries through MCP instead of running many searches and file reads. Once per machine run `npm i -g @colbymchenry/codegraph` and `codegraph telemetry off`, then `codegraph init` in this repo. The index stays in `.codegraph/`, which git ignores. `.mcp.json` starts the server with telemetry off.
+<!-- CODEGRAPH_END -->

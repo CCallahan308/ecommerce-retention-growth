@@ -48,3 +48,6 @@ htmlcov/
 # Local env vars
 .env
 .env.local
+
+# CodeGraph local index (rebuilt per machine with `codegraph init`)
+.codegraph/
